@@ -1,0 +1,33 @@
+{
+    "version": "1.0.0",
+    "description": "水豚桌宠 - 可爱的桌面宠物，会散步、打字、听歌、看视频，支持多套形象",
+    "homepage": "https://github.com/hhjjzmoon-coder/capybara-pet",
+    "license": "MIT",
+    "notes": [
+        "首次运行若提示「Windows 已保护你的电脑」，请点「更多信息」→「仍要运行」。",
+        "原项目：https://github.com/hhjjzmoon-coder/capybara-pet"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hhjjzmoon-coder/capybara-pet/releases/download/v1.0.0/capybara-pet-win-1.0.0.zip",
+            "hash": "daa1cbd03f3a6ac10831b18028147ae406ffc02755cca6b9cb6c4ebce10e6d25",
+            "extract_dir": "水豚桌宠-win32-x64",
+            "shortcuts": [
+                [
+                    "水豚桌宠.exe",
+                    "水豚桌宠"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/hhjjzmoon-coder/capybara-pet"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hhjjzmoon-coder/capybara-pet/releases/download/v$version/capybara-pet-win-$version.zip"
+            }
+        }
+    }
+}
